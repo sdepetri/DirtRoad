@@ -32,3 +32,8 @@ nombre ni como identidad de la aplicación y no está afiliado a OsmAnd BV.
 Base: rama `r5.5`, commit `1823834ed50966f8760f431079914147e26f9dfa`.
 
 - Documentación de licencia, créditos y origen (README.md, NOTICE.md).
+- Flavor de compilación `dirtroad` (`OsmAnd/build.gradle`,
+  `OsmAnd/AndroidManifest-dirtroad.xml`) con nombre "DirtRoad" y
+  `applicationId` `io.github.sdepetri.dirtroad`. Al no usar el paquete de la
+  versión gratuita de OsmAnd, no se aplica el límite de descargas de mapas.
+- Workflow de GitHub Actions `build-dirtroad-apk.yml` para compilar el APK de debug.

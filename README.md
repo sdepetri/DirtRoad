@@ -9,11 +9,23 @@ oficial de OsmAnd ni está afiliado, respaldado o patrocinado por OsmAnd BV.**
 "OsmAnd" es una marca de OsmAnd BV y se menciona aquí sólo para indicar el
 origen del código.
 
-## Diferencias con OsmAnd (planificadas)
+## Diferencias con OsmAnd
 
 - Sin límite en la cantidad de mapas offline que se pueden descargar e instalar.
-- Identidad propia (nombre, `applicationId` e íconos) para poder instalarse
-  junto a OsmAnd sin conflictos.
+- Nombre y `applicationId` propios (`io.github.sdepetri.dirtroad`), para poder
+  instalarse junto a OsmAnd sin conflictos.
+- Pendiente: íconos y arte propios (hoy se usa el arte de OsmAnd, sólo para
+  instalación local).
+
+## Compilar
+
+El APK de debug se compila con GitHub Actions: en la pestaña *Actions*, ejecutar
+**Build DirtRoad debug apk** y descargar el artefacto `dirtroad-debug-apk`.
+
+Localmente (JDK 17 y Android SDK, con los repos de recursos de OsmAnd clonados
+al lado, como en el workflow):
+
+    ./gradlew assembleDirtroadLegacyArm64Debug
 
 Los cambios respecto del código original se registran en el historial de git a
 partir del commit de importación, y se resumen en [NOTICE.md](NOTICE.md).

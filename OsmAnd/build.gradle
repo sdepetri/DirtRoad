@@ -103,6 +103,10 @@ android {
 			java.srcDirs = ["src-huawei", "src-nogplay"]
 			manifest.srcFile "AndroidManifest-huawei.xml"
 		}
+		dirtroad {
+			java.srcDirs = ["src-google", "src-osmand", "src-nogplay"]
+			manifest.srcFile "AndroidManifest-dirtroad.xml"
+		}
 
 		legacy {
 			jniLibs.srcDirs = ["libc++"]
@@ -146,6 +150,13 @@ android {
 			dimension "version"
 			applicationId "net.osmand.huawei"
 			resValue "string", "app_name", "OsmAnd"
+			resValue "string", "app_edition", ""
+		}
+		// DirtRoad: own package name, so Version.isFreeVersion() is false and the free map download limit does not apply
+		dirtroad {
+			dimension "version"
+			applicationId "io.github.sdepetri.dirtroad"
+			resValue "string", "app_name", "DirtRoad"
 			resValue "string", "app_edition", ""
 		}
 
