@@ -105,6 +105,7 @@ android {
 		}
 		dirtroad {
 			java.srcDirs = ["src-google", "src-osmand", "src-nogplay"]
+			res.srcDirs = ["res-dirtroad"]
 			manifest.srcFile "AndroidManifest-dirtroad.xml"
 		}
 

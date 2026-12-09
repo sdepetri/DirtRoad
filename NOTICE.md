@@ -36,4 +36,6 @@ Base: rama `r5.5`, commit `1823834ed50966f8760f431079914147e26f9dfa`.
   `OsmAnd/AndroidManifest-dirtroad.xml`) con nombre "DirtRoad" y
   `applicationId` `io.github.sdepetri.dirtroad`. Al no usar el paquete de la
   versión gratuita de OsmAnd, no se aplica el límite de descargas de mapas.
+- Ícono propio de la app (`OsmAnd/res-dirtroad`), compartido con el proyecto
+  DirtTrail, que reemplaza el recurso `icon` de OsmAnd en el flavor `dirtroad`.
 - Workflow de GitHub Actions `build-dirtroad-apk.yml` para compilar el APK de debug.

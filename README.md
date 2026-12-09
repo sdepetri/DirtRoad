@@ -14,8 +14,9 @@ origen del código.
 - Sin límite en la cantidad de mapas offline que se pueden descargar e instalar.
 - Nombre y `applicationId` propios (`io.github.sdepetri.dirtroad`), para poder
   instalarse junto a OsmAnd sin conflictos.
-- Pendiente: íconos y arte propios (hoy se usa el arte de OsmAnd, sólo para
-  instalación local).
+- Ícono de la app propio.
+- Pendiente: reemplazar el resto del arte de OsmAnd (splash, íconos internos);
+  hoy se usa sólo para instalación local.
 
 ## Compilar
 
